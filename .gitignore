@@ -1,0 +1,7 @@
+.next/
+node_modules/
+out/
+.netlify/
+Vedadi-Legal-netlify.zip
+Vedadi-Legal-prototype.zip
+zip-project-netlify.ps1
